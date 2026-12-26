@@ -1,0 +1,14 @@
+# ZERO
+
+> ZERO is a new place to eat well, drink well and live well, launching soon. ZERO stands for "0 unhealthy lifestyle": premium food, healthy drinks and a lifestyle built around LFG.
+
+Good food. Good mood. Good life. New Year. New You.
+
+This is the public GitHub profile of ZERO. zerolfg.com is currently a coming-soon page with a countdown to the launch. The full story, menu and location are not public yet. Follow the links below for news.
+
+## Links
+
+- [Website](https://zerolfg.com/): Countdown to the ZERO launch.
+- [Instagram](https://www.instagram.com/zero.lfg/): News and updates from ZERO.
+- [Facebook](https://www.facebook.com/zero.lfg): News and updates from ZERO.
+- [GitHub](https://github.com/zerolfg): ZERO organization profile.
