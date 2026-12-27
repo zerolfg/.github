@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://zerolfg.com"><img src="https://img.shields.io/badge/zerolfg.com-D5FB21?style=for-the-badge&logo=googlechrome&logoColor=0B0E0D&labelColor=D5FB21" alt="Website: zerolfg.com"></a>
-  <a href="https://www.facebook.com/zero.lfg"><img src="https://img.shields.io/badge/Facebook-zero.lfg-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook: zero.lfg"></a>
-  <a href="https://www.instagram.com/zero.lfg/"><img src="https://img.shields.io/badge/Instagram-zero.lfg-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: zero.lfg"></a>
+  <a href="https://zerolfg.com"><img src="./assets/badge-website.svg" alt="Website: zerolfg.com" height="36"></a>
+  <a href="https://www.facebook.com/zero.lfg"><img src="./assets/badge-facebook.svg" alt="Facebook: zero.lfg" height="36"></a>
+  <a href="https://www.instagram.com/zero.lfg/"><img src="./assets/badge-instagram.svg" alt="Instagram: zero.lfg" height="36"></a>
 </p>
 
 <br>
